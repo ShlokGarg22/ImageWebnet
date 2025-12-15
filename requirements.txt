@@ -1,0 +1,14 @@
+torch
+torchvision
+transformers
+pillow
+numpy
+faiss-cpu
+networkx
+fastapi
+uvicorn
+python-multipart
+scikit-learn
+pytesseract
+streamlit
+pyvis
